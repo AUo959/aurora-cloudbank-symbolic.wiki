@@ -97,6 +97,22 @@ Browse the left sidebar to explore:
 
 ---
 
+## 🆕 Latest Release: v2.1.0 (November 17, 2025)
+
+**Major Feature Expansion** with 5 new coordination modules and infrastructure improvements:
+
+- 🛡️ **Ethics Gate & Relay Manager** - L1-L3 boundary enforcement
+- 🕸️ **Glyph Mesh Controller** - Multi-agent coordination
+- 📡 **HALO/PAS Drift Controller** - Timeline integrity monitoring
+- 🔧 **PatchWeaver Engine** - Ethics-gated state patching
+- ⚛️ **Quantum Forge v3.0** - Production quantum simulation suite
+
+**Infrastructure:** CI gating, Vercel deployment, Pydantic V2 migration, 100% test coverage (1065+ tests)
+
+→ *See: [[Changelog]] for full release notes*
+
+---
+
 ## 📈 Status
 CloudBank Symbolic is actively maintained and used in production environments.
 
