@@ -13,6 +13,6 @@ Bindings interface Aurora’s symbolic/quantum subsystems with ORION/GUMAS roles
 - Memory seals for reversible checkpoints
 
 ### Related Pages
-- [COMMAND_REFERENCE](../.github/COMMAND_REFERENCE.md)
+- [COMMAND_REFERENCE](https://github.com/AUo959/aurora-cloudbank-symbolic/blob/main/.github/COMMAND_REFERENCE.md)
 - [Ethics Engine](Ethics-Engine)
 - [Memory Anchors](Memory-Anchors)
